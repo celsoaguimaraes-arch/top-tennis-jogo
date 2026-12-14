@@ -7,11 +7,11 @@
   <link rel="icon" type="image/png" href="./favicon.png" />
   <meta name="description" content="Jogue tênis na quadra do TOP TENNIS CLUB. A vida em movimento, no computador e no celular." />
   <title>TOP TENNIS CLUB · Entre na quadra</title>
-  <script type="module" crossorigin src="./assets/index-uI8nJsuW.js"></script>
+  <script type="module" crossorigin src="./assets/index-D_ibJ4-f.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/shadowMap.fragment-BKlkM15-.js">
   <link rel="modulepreload" crossorigin href="./assets/hdrIrradianceFiltering.vertex-DwpOuyPt.js">
   <link rel="modulepreload" crossorigin href="./assets/hdrIrradianceFiltering.fragment-ULT0Qglt.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-CBT6ImsN.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-BJg2mY2C.css">
 </head>
 <body>
   <canvas id="game" aria-label="Quadra de tênis em primeira pessoa"></canvas>
@@ -29,7 +29,7 @@
         <p>Pegue o ritmo no treino.<br>Depois, desafie um adversário no saibro.</p>
         <div class="mode-choices"><button id="start" class="primary" disabled>Preparando a quadra…</button><button id="start-match" class="secondary" disabled>Jogar contra a IA <span class="tennis-ball" aria-hidden="true"></span></button></div>
         <div class="match-options"><label>DIFICULDADE DA IA<select id="difficulty"><option value="easy">Fácil</option><option value="medium">Médio</option><option value="hard">Difícil</option></select></label><label>PARTIDA<select id="match-format"><option value="game">Um game</option><option value="short-set">Set curto · 4 games</option></select></label></div>
-        <p class="howto-short">Arraste para mirar. Segure e solte para bater. A corrida é automática.</p><div id="asset-status" class="asset-status" role="status">Preparando quadra original…</div>
+        <p class="howto-short">Escolha a mira, segure e solte para bater. A corrida é automática.</p><div id="asset-status" class="asset-status" role="status">Preparando quadra original…</div>
       </div>
       <aside class="howto"><span class="small-label">ENTRE NO JOGO</span><div><span class="instruction-icon">◎</span><p><strong>Mire</strong><span id="aim-instruction">Mova o mouse para escolher a direção.</span></p></div><div><span class="instruction-icon">◉</span><p><strong>Prepare e bata</strong><span id="hit-instruction">Segure o clique. Solte com a bola perto.</span></p></div><div><span class="instruction-icon">↔</span><p><strong>Entre no ritmo</strong><span>A corrida é automática. No saque, solte com a bola no alto.</span></p></div></aside>
       <div class="welcome-bottom"><span>BIRIGUI · SP</span><a href="https://toptennisclub.com.br/" target="_blank" rel="noopener">toptennisclub.com.br</a><a class="visual-link" href="./amostra.html">Ver jogador · v0.6</a></div>
@@ -43,7 +43,7 @@
       <div id="coach" class="coach" role="status" hidden></div>
       <div class="bottom-hint" id="desktop-hint"><kbd>MOUSE</kbd> mirar <span>·</span> <kbd>CLIQUE OU ESPAÇO</kbd> segure e solte para bater <span>·</span> <kbd>ESC</kbd> pausa</div>
       <div class="auto-badge">CORRIDA AUTOMÁTICA</div>
-      <div id="touch-controls" class="touch-controls"><div class="touch-look">ARRASTE PARA MIRAR</div><button id="hit" class="hit-button" aria-label="Segure e solte para rebater"><span class="tennis-ball"></span><strong id="hit-label">BATER</strong><small id="hit-hint">segure e solte</small></button></div>
+      <div id="touch-controls" class="touch-controls"><div id="aim-pad" class="aim-pad" role="slider" aria-label="Mira: arraste para os lados" aria-valuemin="-100" aria-valuemax="100" aria-valuenow="0"><i class="aim-knob" aria-hidden="true"></i><strong>MIRAR</strong><small>arraste</small></div><button id="hit" class="hit-button" aria-label="Segure e solte para rebater"><span class="tennis-ball"></span><strong id="hit-label">BATER</strong><small id="hit-hint">segure e solte</small></button></div>
     </section>
     <section id="pause-screen" class="overlay modal-screen" hidden><div class="modal-card"><span class="eyebrow">NO SEU TEMPO</span><h2>Uma pausa<br>entre as bolas.</h2><p>Seu jogo continua de onde parou.</p><button id="resume" class="primary">Voltar à quadra</button><button id="restart-pause" class="text-button">Recomeçar</button><button id="pause-home" class="text-button">Escolher outro modo</button></div></section>
     <section id="results" class="overlay modal-screen" hidden><div class="modal-card result-card"><span class="eyebrow" id="result-eyebrow">TREINO CONCLUÍDO</span><h2 id="result-title">Bom jogo.</h2><p id="result-subtitle">Mais uma rodada, mais ritmo.</p><div class="result-stats"><div><strong id="result-in">0</strong><span id="result-left-label">DE 20 DENTRO</span></div><div><strong id="result-best">0</strong><span id="result-right-label">MELHOR SEQUÊNCIA</span></div></div><div class="result-detail" id="result-detail"></div><button id="restart" class="primary">Jogar novamente</button><a class="club-link" href="https://toptennisclub.com.br/" target="_blank" rel="noopener">Entrar na lista de interesse do clube</a><br><button id="back-home" class="text-button">Escolher outro modo</button></div></section>
