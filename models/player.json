@@ -1,0 +1,24 @@
+{
+  "source": "SKM_Quinn_Simple / Unreal development project",
+  "bytes": 889364,
+  "sha256": "350d08910246e8a91d533e98c0393dd675b75e37a7744c6e3fe6230709e50e1d",
+  "joints": 89,
+  "bounds": {
+    "min": [
+      -0.5190572738647461,
+      -0.00018403001013211906,
+      -0.11188258230686188
+    ],
+    "max": [
+      0.5190572738647461,
+      1.8019094467163086,
+      0.2545154392719269
+    ]
+  },
+  "animations": [
+    "idle",
+    "run-left",
+    "run-right"
+  ],
+  "notes": "Original locomotion. Tennis strokes use runtime arm IK; this is the template mannequin, not a final human athlete."
+}

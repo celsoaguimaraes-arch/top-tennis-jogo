@@ -1,0 +1,24 @@
+{
+  "source": "Microsoft Rocketbox Sports_Male_04 (MIT, see athlete-LICENSE.txt)",
+  "bytes": 642440,
+  "sha256": "3e55c9a8c40cda71c5441d1938aa7a6d1b4127fe852be50de90905904904cc4d",
+  "joints": 81,
+  "bounds": {
+    "min": [
+      -0.6741140484809875,
+      0.002631950890645385,
+      -0.12383121252059937
+    ],
+    "max": [
+      0.6741140484809875,
+      1.8068761825561523,
+      0.19849105179309845
+    ]
+  },
+  "animations": [
+    "idle",
+    "run-left",
+    "run-right"
+  ],
+  "notes": "Locomotion and grip retargeted from the Unreal mannequin. Awaiting visual approval."
+}

@@ -1,0 +1,10 @@
+{
+  "derivedFrom": "147a9d6545bcef7a7f3a40347a75cb92efcabf71e52ca99d4f4dd4e2530f5fd0",
+  "bytes": 7895068,
+  "sha256": "51095d6d6e7cf556f1a41e87023a95459bcb3eedf41710f127dc78b7840cea00",
+  "triangles": 585542,
+  "primitives": 285,
+  "gpuInstances": 5033,
+  "materials": 114,
+  "textures": 70
+}

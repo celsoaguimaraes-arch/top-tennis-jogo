@@ -1,0 +1,35 @@
+{
+  "source": "Original Bruno Tênis / Unreal Engine 5.8",
+  "court": "Agrupar_34",
+  "sourceBytes": 71101608,
+  "bytes": 20168800,
+  "envelopeSourceBytes": 2857148,
+  "sha256": "147a9d6545bcef7a7f3a40347a75cb92efcabf71e52ca99d4f4dd4e2530f5fd0",
+  "triangles": 1732614,
+  "primitives": 1229,
+  "gpuInstances": 37112,
+  "materials": 115,
+  "textures": 165,
+  "courtBounds": {
+    "min": [
+      -5.489117937115385,
+      0,
+      -11.889464300000009
+    ],
+    "max": [
+      5.480885799999996,
+      0.9754040241241455,
+      11.880538446818296
+    ]
+  },
+  "coverage": {
+    "actors": 6827,
+    "includesInstancedMeshes": true,
+    "gymFacade": 48,
+    "gymRoof": 6,
+    "gymEnvelopeComplete": true,
+    "protectedGymMeshes": 5118,
+    "fences": 168
+  },
+  "axisConvention": "Babylon AUTO: X width, Y height, Z length; court floor at zero"
+}

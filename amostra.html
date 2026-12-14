@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="pt-BR">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#141f31"><title>TOP TENNIS CLUB · Amostra visual</title><link rel="icon" href="./favicon.png">  <script type="module" crossorigin src="./assets/amostra-DUAM1_lo.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/shadowMap.fragment-BKlkM15-.js">
+  <link rel="stylesheet" crossorigin href="./assets/amostra-kYCyDzmq.css">
+</head>
+<body>
+  <canvas id="visual" aria-label="Inspeção do jogador articulado e da quadra"></canvas>
+  <header><a href="./" aria-label="TOP TENNIS CLUB, início"><img src="./brand/logo-club-branco.png" alt="TOP TENNIS CLUB" width="104" height="52"></a><a class="back" href="./">Ir para a partida</a></header>
+  <section class="intro"><span class="eyebrow">AMOSTRA VISUAL · V0.6</span><h1>Movimento<br>em quadra.</h1><p>Gire a câmera e observe o jogador de perto.</p><p class="status" id="status" role="status">Carregando cenário e jogador…</p></section>
+  <section class="controls" aria-label="Controles da amostra">
+    <div class="views"><button id="player-view" class="selected">Observar jogador</button><button id="court-view">Ver quadra</button><button id="facade-view">Ver fachada</button></div>
+    <div class="fields"><label>Personagem<select id="character"><option value="atleta">Atleta (em avaliação)</option><option value="manequim">Manequim</option></select></label><label>Movimento<select id="motion"><option value="ready">Espera</option><option value="run-right">Deslocamento</option><option value="forehand">Direita</option><option value="backhand">Esquerda</option><option value="serve">Saque</option></select></label><label>Velocidade<select id="speed"><option value="1">Normal</option><option value="0.5">Meia velocidade</option><option value="0.25">Câmera lenta</option></select></label><button id="pause-motion">Pausar movimento</button></div>
+    <label class="timeline">Instante do movimento<input id="timeline" aria-label="Instante do movimento" type="range" min="0" max="100" value="0"></label>
+    <p>Arraste para girar · use a roda ou dois dedos para aproximar</p>
+    <small>Atleta: Microsoft Rocketbox, licença MIT, em avaliação. Manequim: modelo de estudo do projeto Unreal, ainda usado na partida.</small>
+  </section>
+</body></html>
